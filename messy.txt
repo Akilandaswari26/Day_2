@@ -1,0 +1,12 @@
+Name,Age,City
+ Akila ,25 , Chennai
+ Priya , , Madurai
+ Karthik ,30, Coimbatore
+ Ravi ,22,
+ Meena ,28, Salem
+ Tharun,20,Chennai
+ Harini,19, Erode
+ Saravana,26,Coimbatore
+ Kavitha,35,Bhavani
+ Sharu,21,Chennai
+ 
